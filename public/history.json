@@ -4468,5 +4468,10 @@
     "timestamp": "2026-12-18T17:28:26.501Z",
     "spcxPrice": 150.13,
     "jpyRate": 161.676
+  },
+  {
+    "timestamp": "2026-12-18T21:40:17.165Z",
+    "spcxPrice": 154,
+    "jpyRate": 161.803
   }
 ]
